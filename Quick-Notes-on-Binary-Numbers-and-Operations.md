@@ -107,6 +107,59 @@
     echo "ibase=2; obase=16; 11010110" | bc  # Convert binary 11010110 to hexadecimal
     ```
 
+#### Binary Literals Representation
+
+- **Binary Literals:**
+  - Binary literals in C are prefixed with `0b` or `0B`.
+  - Example: `0b1010` (which is 10 in decimal).
+
+#### Suffixes for Binary Literals
+
+- **U or u**: Specifies an unsigned integer.
+  - Example: `0b1010U`
+  - **Use Case**: Ensures the binary literal is treated as an unsigned integer. Useful when working with bitwise operations that should not involve negative numbers.
+- **L or l**: Specifies a long integer.
+  - Example: `0b1010L`
+  - **Use Case**: Indicates that the binary literal should be treated as a long integer. This is necessary when the value exceeds the range of a standard integer.
+- **LL or ll**: Specifies a long long integer.
+  - Example: `0b1010LL`
+  - **Use Case**: Indicates that the binary literal should be treated as a long long integer. This is useful for values requiring more storage than a long integer.
+- **Combining Suffixes:**
+  - **UL or ul**: Unsigned long integer.
+    - Example: `0b1010UL`
+    - **Use Case**: Used for binary literals that should be treated as unsigned long integers.
+  - **ULL or ull**: Unsigned long long integer.
+    - Example: `0b1010ULL`
+    - **Use Case**: Used for binary literals that should be treated as unsigned long long integers. Necessary for very large values that need to be stored without sign.
+
+#### Why Suffixes are Required
+
+- **Type Safety**: Ensures the binary literal is treated with the correct type, avoiding unexpected behaviour, especially in operations where signedness matters.
+- **Memory Allocation**: Helps the compiler allocate the correct amount of memory for the literal.
+- **Performance**: Using the correct type can optimize performance, particularly in systems programming and embedded systems where resources are limited.
+
+#### Examples
+
+1. **Unsigned Integer:**
+   ```c
+   uint8_t a = 0b1100U; // 8-bit unsigned binary literal
+   ```
+
+2. **Long Integer:**
+   ```c
+   long b = 0b1100L; // long binary literal
+   ```
+
+3. **Unsigned Long Long Integer:**
+   ```c
+   unsigned long long c = 0b1100ULL; // unsigned long long binary literal
+   ```
+
+4. **Without Suffix:**
+   ```c
+   int d = 0b1100; // binary literal treated as int by default
+   ```
+
 ### References
 
 - **Books:**
