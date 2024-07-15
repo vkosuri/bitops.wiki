@@ -1,4 +1,7 @@
-### `little_to_big_endian` Function
+
+The `little_to_big_endian` function converts a 32-bit integer from little-endian to big-endian format. In little-endian format, the least significant byte (LSB) is stored first, whereas in big-endian format, the most significant byte (MSB) is stored first. 
+
+This function swaps the byte order to change the endianness of the given 32-bit integer.
 
 ```c
 uint32_t little_to_big_endian(uint32_t x)
@@ -10,10 +13,6 @@ uint32_t little_to_big_endian(uint32_t x)
 }
 ```
 
-### Explanation
-
-The `little_to_big_endian` function converts a 32-bit integer from little-endian to big-endian format. In little-endian format, the least significant byte (LSB) is stored first, whereas in big-endian format, the most significant byte (MSB) is stored first. This function swaps the byte order to change the endianness of the given 32-bit integer.
-
 ### Use Case
 
 This function is used when you need to handle data that comes from or is sent to a system that uses a different endianness. For example, network protocols typically use big-endian format (also known as network byte order), so data sent over a network from a little-endian system (like many personal computers) needs to be converted.
@@ -24,7 +23,7 @@ This function is used when you need to handle data that comes from or is sent to
 - **File I/O**: When reading or writing binary files that use a specific endianness.
 - **Cross-Platform Development**: When developing software that runs on systems with different endianness.
 
-### Example with Markdown Diagram
+### Example with Text Diagram
 
 Let's consider the 32-bit integer `0x12345678`.
 
