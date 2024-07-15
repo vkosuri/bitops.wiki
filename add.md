@@ -1,5 +1,3 @@
-### `add` Function
-
 The `add` function performs the addition of two 8-bit integers `x` and `y` without using the `+` operator. Instead, it uses bitwise operations.
 
 ```c
@@ -162,4 +160,6 @@ Result: x = 11111000 (-8)
 
 ### Summary
 
-The `add` function uses bitwise operations to add two integers by iteratively computing the carry and sum until there are no carry bits left. This method ensures correct addition without using the `+` operator. Using `int8_t` allows handling both positive and negative numbers, making the function versatile for different inputs.
+The `add` function uses bitwise operations to add two integers by iteratively computing the carry and sum until there are no carry bits left. This method ensures correct addition without using the `+` operator. 
+
+Using `int8_t` allows handling both positive and negative numbers, making the function versatile for different inputs.
