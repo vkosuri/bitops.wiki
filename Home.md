@@ -39,14 +39,14 @@ To integrate **bitops** into your STM32, ARM, or Raayan Mini projects:
    git clone https://github.com/vkosuri/bitops.git
    ```
 
-2. **Include the Library**: Include the necessary header files (`bitop.h`) in your source files where bitwise operations are required.
+2. **Include the Library**: Include the necessary header files (`bitops.h`) in your source files where bitwise operations are required.
 
 3. **Build Configuration**: Ensure the library is included in your build system (e.g., Makefile or IDE configuration).
 
 #### Example
 
 ```c
-#include "bitop.h"
+#include "bitops.h"
 
 // Example usage
 int main() {
@@ -68,14 +68,14 @@ For Arduino and custom boards, integrate **bitops** similarly:
 
 1. **Download and Include**: Download the repository or add it as a submodule in your Arduino project.
    
-2. **Include Headers**: Include `bitop.h` in your Arduino sketch or project files.
+2. **Include Headers**: Include `bitops.h` in your Arduino sketch or project files.
 
 3. **Compile and Upload**: Compile and upload your sketch to the Arduino board using the Arduino IDE or CLI.
 
 #### Example
 
 ```c
-#include "bitop.h"
+#include "bitops.h"
 
 // Example usage
 void setup() {
